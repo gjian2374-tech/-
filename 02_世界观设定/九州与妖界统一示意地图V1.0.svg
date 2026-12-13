@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dceaf0"/><stop offset="1" stop-color="#b9d2dc"/></linearGradient>
+  <linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8e0c9"/><stop offset="1" stop-color="#d7c9a9"/></linearGradient>
+  <pattern id="desert" width="22" height="18" patternUnits="userSpaceOnUse"><path d="M0 13 Q7 6 14 13 T28 13" fill="none" stroke="#c49a59" stroke-width="1.5" opacity=".5"/></pattern>
+  <pattern id="forest" width="28" height="26" patternUnits="userSpaceOnUse"><path d="M14 3 L5 18 H23 Z M14 12 L7 24 H21 Z" fill="#6e9871" opacity=".45"/></pattern>
+  <pattern id="snow" width="24" height="22" patternUnits="userSpaceOnUse"><path d="M12 3 L3 19 H21 Z" fill="#fff" opacity=".6"/></pattern>
+  <style>
+    text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#26343a}
+    .title{font-size:34px;font-weight:700;letter-spacing:3px}
+    .subtitle{font-size:15px;fill:#52636a}
+    .region{font-size:22px;font-weight:700}
+    .city{font-size:17px;font-weight:700}
+    .small{font-size:13px}
+    .tiny{font-size:11px;fill:#53646a}
+    .border{fill:none;stroke:#786b56;stroke-width:2.2;stroke-dasharray:8 6}
+    .route{fill:none;stroke:#9a4d3e;stroke-width:4;stroke-dasharray:10 8}
+    .river{fill:none;stroke:#4b91ae;stroke-width:5;stroke-linecap:round}
+    .mountain{fill:#a7a18d;stroke:#756f62;stroke-width:1.5}
+    .pin{fill:#fffaf0;stroke:#6c4737;stroke-width:3}
+    .labelbg{fill:#f8f3e7;stroke:#a99a7e;stroke-width:1.2;opacity:.94}
+  </style>
+</defs>
+<rect width="1600" height="900" fill="url(#sea)"/>
+<path d="M80 130 Q150 72 265 94 L440 65 Q560 90 680 72 L830 100 Q930 82 1065 118 L1215 104 Q1390 155 1470 280 L1500 420 Q1450 530 1480 650 Q1380 775 1210 790 L1030 830 Q880 805 730 835 L540 790 Q400 830 265 750 L125 650 Q80 520 95 390 Q50 250 80 130Z" fill="url(#land)" stroke="#786b56" stroke-width="4"/>
+<path d="M80 130 Q150 72 265 94 L440 65 Q560 90 680 72 L830 100 Q930 82 1065 118 L1215 104 Q1390 155 1470 280 L1500 420 Q1450 530 1480 650 Q1380 775 1210 790 L1030 830 Q880 805 730 835 L540 790 Q400 830 265 750 L125 650 Q80 520 95 390 Q50 250 80 130Z" class="border"/>
+<text x="800" y="48" text-anchor="middle" class="title">九州 · 妖界统一地理示意图</text>
+<text x="800" y="75" text-anchor="middle" class="subtitle">九州行政州与妖界六域的相对方位｜非比例尺地图｜北上南下，东右西左</text>
+
+<!-- North grassland and snow -->
+<path d="M140 150 Q270 105 390 135 L470 245 Q420 310 280 300 L150 255Z" fill="#d5d4b1" stroke="#9b956f" stroke-width="2"/>
+<path d="M140 150 Q270 105 390 135 L470 245 Q420 310 280 300 L150 255Z" fill="url(#forest)"/>
+<text x="270" y="185" text-anchor="middle" class="region">朔风州</text><text x="270" y="210" text-anchor="middle" class="city">朔风关</text><text x="270" y="232" text-anchor="middle" class="small">草海 · 长风峡谷</text>
+<path d="M960 120 Q1110 92 1245 150 L1320 270 Q1250 340 1110 315 L980 245Z" fill="#d8e2e1" stroke="#8da2a4" stroke-width="2"/>
+<path d="M960 120 Q1110 92 1245 150 L1320 270 Q1250 340 1110 315 L980 245Z" fill="url(#snow)"/>
+<text x="1135" y="180" text-anchor="middle" class="region">玄冰州</text><text x="1135" y="205" text-anchor="middle" class="city">冰垣城</text><text x="1135" y="228" text-anchor="middle" class="small">雪山 · 地下热脉</text>
+
+<!-- West desert -->
+<path d="M105 345 Q220 285 365 330 L430 480 Q355 565 190 535 L105 455Z" fill="#e4c58d" stroke="#b18a55" stroke-width="2"/>
+<path d="M105 345 Q220 285 365 330 L430 480 Q355 565 190 535 L105 455Z" fill="url(#desert)"/>
+<text x="260" y="385" text-anchor="middle" class="region">流沙州</text><text x="260" y="412" text-anchor="middle" class="city">西陲城</text><text x="260" y="435" text-anchor="middle" class="small">沙海 · 盐泽 · 绿洲水脉</text>
+<circle cx="350" cy="490" r="7" class="pin"/><text x="365" y="495" class="small">白砾驿 / 白泉绿洲</text>
+
+<!-- Central -->
+<path d="M470 255 Q610 190 790 215 L875 350 L800 500 L580 485 L455 390Z" fill="#e6d8b9" stroke="#a18d6b" stroke-width="2"/>
+<text x="660" y="300" text-anchor="middle" class="region">天衡州</text><text x="660" y="328" text-anchor="middle" class="city">天衡城</text><text x="660" y="350" text-anchor="middle" class="small">御兽盟总署 · 中央档案院</text>
+<path d="M650 385 Q760 360 880 420 L940 550 Q835 620 700 580 L625 485Z" fill="#eadfc5" stroke="#a18d6b" stroke-width="2"/>
+<text x="795" y="465" text-anchor="middle" class="region">河洛州</text><text x="795" y="492" text-anchor="middle" class="city">洛川城</text><text x="795" y="514" text-anchor="middle" class="small">粮仓 · 工坊 · 河运枢纽</text>
+
+<!-- East coast -->
+<path d="M1110 360 Q1250 310 1400 390 L1435 560 Q1330 640 1190 590 L1090 485Z" fill="#d7d8b9" stroke="#a18d6b" stroke-width="2"/>
+<text x="1260" y="425" text-anchor="middle" class="region">沧海州</text><text x="1260" y="452" text-anchor="middle" class="city">潮生城</text><text x="1260" y="475" text-anchor="middle" class="small">港湾 · 海运 · 海兽预警</text>
+<path d="M1370 650 Q1430 620 1480 675 Q1470 745 1390 752 Q1340 710 1370 650Z" fill="#c9d8b8" stroke="#879d7d" stroke-width="2"/>
+<text x="1415" y="694" text-anchor="middle" class="small">扶桑州</text><text x="1415" y="715" text-anchor="middle" class="small">日轮城</text><text x="1415" y="735" text-anchor="middle" class="tiny">岛陆 / 古树 / 火山</text>
+
+<!-- South human states -->
+<path d="M440 535 Q560 485 680 535 L735 680 Q630 755 475 700 L390 610Z" fill="#b9cda9" stroke="#7e9c75" stroke-width="2"/>
+<path d="M440 535 Q560 485 680 535 L735 680 Q630 755 475 700 L390 610Z" fill="url(#forest)"/>
+<text x="560" y="580" text-anchor="middle" class="region">青岚州</text><text x="560" y="607" text-anchor="middle" class="city">南陵城</text><text x="560" y="630" text-anchor="middle" class="small">青岩镇位于北部山道边镇</text>
+<circle cx="470" cy="540" r="7" class="pin"/><text x="375" y="535" class="small">青岩镇</text>
+<path d="M265 575 Q370 540 445 605 L430 720 Q330 775 235 700Z" fill="#b6c5a1" stroke="#7e9c75" stroke-width="2"/>
+<path d="M265 575 Q370 540 445 605 L430 720 Q330 775 235 700Z" fill="url(#forest)"/>
+<text x="340" y="640" text-anchor="middle" class="region">百越州</text><text x="340" y="670" text-anchor="middle" class="city">百越城</text><text x="340" y="692" text-anchor="middle" class="small">丘陵 · 沼泽 · 古寨</text>
+
+<!-- Mountains and rivers -->
+<g>
+ <path d="M350 230 L390 190 L425 235 L455 205 L490 265 L525 230 L560 290 L590 260 L625 320 L660 285 L700 345 L735 315 L770 370" fill="none" stroke="#827b6c" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M350 230 L390 190 L425 235 L455 205 L490 265 L525 230 L560 290 L590 260 L625 320 L660 285 L700 345 L735 315 L770 370" fill="none" stroke="#c6c0ad" stroke-width="6" stroke-linecap="round"/>
+ <text x="520" y="180" class="small">中州脊梁山系</text>
+ <path d="M430 640 Q520 560 640 470 Q730 425 820 470 Q950 510 1120 450" class="river"/>
+ <path d="M480 260 Q520 315 610 365 Q700 405 795 465" class="river"/>
+ <path d="M795 465 Q900 430 1030 470 Q1110 490 1210 465" class="river"/>
+ <text x="930" y="445" class="small" fill="#286b8b">衡水 / 洛水水系</text>
+</g>
+
+<!-- Mist mountains / border -->
+<path d="M160 735 Q280 665 410 715 Q550 780 700 720 Q835 675 975 725 Q1120 775 1280 700" fill="none" stroke="#706e64" stroke-width="24" stroke-linecap="round"/>
+<path d="M160 735 Q280 665 410 715 Q550 780 700 720 Q835 675 975 725 Q1120 775 1280 700" fill="none" stroke="#b9b2a2" stroke-width="13" stroke-linecap="round"/>
+<text x="760" y="760" text-anchor="middle" class="region">雾山山脉 · 两界边界带</text>
+<text x="760" y="784" text-anchor="middle" class="small">界隙、巡防线、迁徙通道；越界需许可与向导</text>
+
+<!-- Demon realm below -->
+<path d="M90 805 Q220 770 355 805 L520 820 Q690 800 840 820 L1040 805 Q1240 780 1500 820 L1500 900 L90 900Z" fill="#344d4c" stroke="#243c3b" stroke-width="2"/>
+<text x="800" y="846" text-anchor="middle" class="region" fill="#f1e9d6" style="fill:#f1e9d6">妖界六域（生态区与政治共同体，不是单一王国）</text>
+<g font-size="15" fill="#f5f0e3">
+ <rect x="115" y="860" width="210" height="28" rx="10" fill="#52755e"/><text x="220" y="880" text-anchor="middle" style="fill:#fff">万灵林海议庭</text>
+ <rect x="355" y="860" width="190" height="28" rx="10" fill="#47758a"/><text x="450" y="880" text-anchor="middle" style="fill:#fff">沧潮水盟</text>
+ <rect x="575" y="860" width="190" height="28" rx="10" fill="#9a5944"/><text x="670" y="880" text-anchor="middle" style="fill:#fff">赤烬火部联盟</text>
+ <rect x="795" y="860" width="190" height="28" rx="10" fill="#787665"/><text x="890" y="880" text-anchor="middle" style="fill:#fff">玄岩山庭</text>
+ <rect x="1015" y="860" width="190" height="28" rx="10" fill="#b18a48"/><text x="1110" y="880" text-anchor="middle" style="fill:#fff">天金游猎盟</text>
+ <rect x="1235" y="860" width="210" height="28" rx="10" fill="#716b8b"/><text x="1340" y="880" text-anchor="middle" style="fill:#fff">祖源守约会</text>
+</g>
+
+<!-- Routes -->
+<path d="M470 540 Q520 500 560 607 Q600 520 660 328" class="route"/>
+<text x="480" y="485" class="small" fill="#8d4034">青岩—南陵—山海—天衡驿路</text>
+<path d="M660 328 Q470 380 260 412" class="route"/>
+<text x="410" y="360" class="small" fill="#8d4034">天衡—西陲商道</text>
+
+<!-- Legend / compass -->
+<g transform="translate(1490 100)">
+ <path d="M0 50 L0 0 M0 0 L-10 18 M0 0 L10 18" stroke="#26343a" stroke-width="3" fill="none"/>
+ <text x="0" y="70" text-anchor="middle" class="small">北</text>
+</g>
+<g transform="translate(95 100)">
+ <rect x="0" y="0" width="260" height="112" rx="12" class="labelbg"/>
+ <text x="18" y="26" class="small" font-weight="700">图例</text>
+ <path d="M18 48 H75" class="route"/><text x="88" y="53" class="tiny">主要驿路/商道（示意）</text>
+ <path d="M18 72 H75" class="river"/><text x="88" y="77" class="tiny">主要河流水系</text>
+ <path d="M18 96 H75" stroke="#706e64" stroke-width="12" stroke-linecap="round"/><text x="88" y="101" class="tiny">雾山边界山脉</text>
+</g>
+<text x="800" y="895" text-anchor="middle" class="tiny" style="fill:#dbe5dc">说明：九州为行政州，五府为旧阵维护辖区；妖界六域为生态/政治共同体。图示表达相对方位，不作为精确测绘坐标。</text>
+</svg>
