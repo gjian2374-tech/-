@@ -44,6 +44,7 @@
 <!-- Central -->
 <path d="M470 255 Q610 190 790 215 L875 350 L800 500 L580 485 L455 390Z" fill="#e6d8b9" stroke="#a18d6b" stroke-width="2"/>
 <text x="660" y="300" text-anchor="middle" class="region">天衡州</text><text x="660" y="328" text-anchor="middle" class="city">天衡城</text><text x="660" y="350" text-anchor="middle" class="small">御兽盟总署 · 中央档案院</text>
+<circle cx="620" cy="405" r="7" class="pin"/><text x="635" y="410" class="city">山海城 / 山海学院</text>
 <path d="M650 385 Q760 360 880 420 L940 550 Q835 620 700 580 L625 485Z" fill="#eadfc5" stroke="#a18d6b" stroke-width="2"/>
 <text x="795" y="465" text-anchor="middle" class="region">河洛州</text><text x="795" y="492" text-anchor="middle" class="city">洛川城</text><text x="795" y="514" text-anchor="middle" class="small">粮仓 · 工坊 · 河运枢纽</text>
 
@@ -92,7 +93,7 @@
 </g>
 
 <!-- Routes -->
-<path d="M470 540 Q520 500 560 607 Q600 520 660 328" class="route"/>
+<path d="M470 540 Q520 500 560 607 Q600 520 620 405 Q640 360 660 328" class="route"/>
 <text x="480" y="485" class="small" fill="#8d4034">青岩—南陵—山海—天衡驿路</text>
 <path d="M660 328 Q470 380 260 412" class="route"/>
 <text x="410" y="360" class="small" fill="#8d4034">天衡—西陲商道</text>
